@@ -6,6 +6,8 @@ local synsaveinstance = loadstring(game:HttpGet(Params.RepoURL .. Params.SSI..".
 local Options = {
   NilInstances = true,
   SafeMode = false, -- Set to true if game has an AntiCheat or if roblox had an updated so you won't get banned else you can use false for your executor if your not scared of ban.
-  SaveBytecode = true
+  SaveBytecode = true,
+  RemovePlayerCharacters = false, 
+  SavePlayers = true
 }
 synsaveinstance(Options)
